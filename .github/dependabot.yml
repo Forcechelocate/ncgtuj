@@ -1,0 +1,13 @@
+version: 2
+updates:
+  # Single root entry: the pnpm workspace lockfile at the root covers
+  # every workspace package. Per-directory npm entries fail to resolve
+  # workspace dependencies, so they are intentionally not listed.
+  - package-ecosystem: "npm"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
